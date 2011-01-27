@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+            "apache's zookeeper wiki":/apache/zookeeper
+            for more information.
