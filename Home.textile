@@ -7,6 +7,8 @@ Loaded plugins: fastestmirror, security
 
 ...
 
+_Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
+
 h2. Configure SSH To Work With Your Github Account 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
@@ -139,6 +141,8 @@ Client {
        useTicketCache=false
        debug=true;
 };
+
+_Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working : the zk Client cannot authenticate itself using the ticket cache. It might be my configuration is mistaken; thanks for any help on this._
 
 h2. (in shell #2) Start Zookeeper Client 
 
