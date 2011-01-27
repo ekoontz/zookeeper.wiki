@@ -22,13 +22,13 @@ h2. Git Clone Secure Zookeeper
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git checkout sasl
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ git checkout sasl
 
 h2. Build 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export PATH=$JAVA_HOME/bin:$PATH
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ ant clean compile
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export PATH=$JAVA_HOME/bin:$PATH
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ ant clean compile
 
 h2. Setup Kerberos KDC 
 
