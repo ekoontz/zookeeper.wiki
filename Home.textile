@@ -2,11 +2,10 @@ h1. Up and Running with Secure Zookeeper
 
 h2. Install Packages  
 
-<pre><code>[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
 Loaded plugins: fastestmirror, security
 
 ...
-</code></pre>
 
 h2. Configure SSH To Work With Your Github Account 
 
@@ -24,19 +23,19 @@ Host *.github.com
 
 h2. Git Clone Secure Zookeeper  
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git checkout sasl
 
 h2. Build 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export PATH=$JAVA_HOME/bin:$PATH
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ ant clean compile
 
 h2. Setup Kerberos KDC 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kdb5_util create -s
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kdb5_util create -s
 
 Loading random data
 
@@ -53,7 +52,7 @@ Enter KDC database master key:
 Re-enter KDC database master key to verify: 
 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo /etc/init.d/krb5kdc start
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo /etc/init.d/krb5kdc start
 
 Starting Kerberos 5 KDC: [60G[[0;32m  OK  [0;39m]
 
@@ -78,23 +77,23 @@ kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclie
 
 h2. Configure Clients to use localhost as KDC 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat /etc/krb5.conf | grep localhost 
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat /etc/krb5.conf | grep localhost 
   kdc = localhost
   admin_server = localhost
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Server 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/zookeeper.keytab zookeeper/server
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/zookeeper.keytab zookeeper/server
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ klist
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Client 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/myzkclient.keytab  myzkclient
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/myzkclient.keytab  myzkclient
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ klist
 
 h2. Configure Zookeeper Server 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/zoo.cfg
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/zoo.cfg
 tickTime=2000
 
 initLimit=10
@@ -120,7 +119,7 @@ Server {
 
 h2. Start Zookeeper Server 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
 
 JMX enabled by default
 
@@ -187,7 +186,7 @@ Using config: bin/../conf/zoo.cfg
 
 h2. (in shell #2) Configure Zookeeper Client 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/client.conf
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/client.conf
 
 
 Client {
@@ -201,11 +200,11 @@ Client {
 
 h2. (in shell #2) Start Zookeeper Client 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181 -jaas conf/client.conf
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181 -jaas conf/client.conf
 
 h2. (in shell #1) Watch client activity in Zookeeper Server log: 
 
-bc..2011-01-27 20:30:58,154 [myid:] - INFO  [SyncThread:0:ZooKeeperServer@576] - Established session 0x12dc92756790000 with negotiated timeout 30000 for client /127.0.0.1:33232
+bc.. 2011-01-27 20:30:58,154 [myid:] - INFO  [SyncThread:0:ZooKeeperServer@576] - Established session 0x12dc92756790000 with negotiated timeout 30000 for client /127.0.0.1:33232
 
 2011-01-27 20:30:58,211 [myid:] - INFO  [SyncThread:0:FinalRequestProcessor@318] - FinalRequestProcessor:ProcessRequest():Responding to client SASL token.
 
