@@ -45,18 +45,13 @@ Starting Kerberos 5 KDC: [60G[[0;32m  OK  [0;39m]
 
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kadmin.local
 Authenticating as principal root/admin@EXAMPLE.COM with password.
-
 kadmin.local:  addprinc -randkey zookeeper/localhost
-
 WARNING: no policy specified for zookeeper/localhost@EXAMPLE.COM; defaulting to no policy
-
 Principal "zookeeper/localhost@EXAMPLE.COM" created.
-
 kadmin.local:  addprinc -randkey myzkclient
 WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/zookeeper.keytab zookeeper/localhost
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
-
 
 h2. Configure Clients to use localhost as KDC 
 
@@ -78,19 +73,12 @@ h2. Configure Zookeeper Server
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/zoo.cfg
 tickTime=2000
-
 initLimit=10
-
 syncLimit=5
-
 dataDir=/home/ec2-user/zk-data
-
 clientPort=2181
-
 jaasConf=/home/ec2-user/zookeeper/conf/server.conf
-
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/server.conf
-
 Server {
        com.sun.security.auth.module.Krb5LoginModule required
        useKeyTab=true
