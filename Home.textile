@@ -31,26 +31,17 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ export JAVA_HOME=/usr/lib/jvm/java-1.6
 h2. Setup Kerberos KDC 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kdb5_util create -s
-
 Loading random data
-
 Initializing database '/var/kerberos/krb5kdc/principal' for realm 'EXAMPLE.COM',
-
 master key name 'K/M@EXAMPLE.COM'
-
 You will be prompted for the database Master Password.
-
 It is important that you NOT FORGET this password.
-
 Enter KDC database master key: 
-
 Re-enter KDC database master key to verify: 
-
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo /etc/init.d/krb5kdc start
 
 Starting Kerberos 5 KDC: [60G[[0;32m  OK  [0;39m]
-
 
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kadmin.local
 Authenticating as principal root/admin@EXAMPLE.COM with password.
@@ -62,11 +53,8 @@ WARNING: no policy specified for zookeeper/localhost@EXAMPLE.COM; defaulting to 
 Principal "zookeeper/localhost@EXAMPLE.COM" created.
 
 kadmin.local:  addprinc -randkey myzkclient
-
 WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
-
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/zookeeper.keytab zookeeper/localhost
-
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
 
 
