@@ -125,9 +125,6 @@ Using config: bin/../conf/zoo.cfg
 2011-01-27 20:25:54,535 [myid:] - INFO  [main:NIOServerCnxnFactory@95] - binding to port 0.0.0.0/0.0.0.0:2181
 2011-01-27 20:25:54,546 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/snapshot.0
 2011-01-27 20:25:54,550 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
-2011-01-27 20:30:58,004 [myid:] - INFO  [NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:NIOServerCnxnFactory@201] - Accepted socket connection from /127.0.0.1:33232
-2011-01-27 20:30:58,037 [myid:] - INFO  [NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:ZooKeeperServer@800] - Client attempting to establish new session at /127.0.0.1:33232
-2011-01-27 20:30:58,040 [myid:] - INFO  [SyncThread:0:FileTxnLog@197] - Creating new log file: log.1
 
 h2. (in shell #2) Configure Zookeeper Client 
 
