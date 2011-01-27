@@ -7,7 +7,7 @@ Loaded plugins: fastestmirror, security
 
 ...
 
-_Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
+p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
 
 h2. Configure SSH To Work With Your Github Account 
 
