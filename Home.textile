@@ -2,14 +2,15 @@ h1. Up and Running with Secure Zookeeper
 
 h2. Install Packages  
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
+<pre><code>[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
 Loaded plugins: fastestmirror, security
 
 ...
+</code></pre>
 
 h2. Configure SSH To Work With Your Github Account 
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
 Host *.github.com
 
      Hostname github.com
