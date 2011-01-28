@@ -137,7 +137,8 @@ Client {
        debug=true;
 };
 
-p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working: the zk Client cannot authenticate itself using the ticket cache. It might be my configuration is mistaken; thanks for any help on this._
+p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working: the zk Client cannot authenticate itself using the ticket cache. _
+p. _It might be my configuration is mistaken; thanks for any help on this._
 
 h2. (in shell #2) Start Zookeeper Client 
 
