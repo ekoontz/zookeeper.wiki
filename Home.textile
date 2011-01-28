@@ -10,7 +10,7 @@ p. Also feel free to substitute your favorite editor for @emacs@ in the above.
 
 h2. Clone my Zookeeper Repository
 
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
 
 h2. Switch to the @sasl@ branch
 
