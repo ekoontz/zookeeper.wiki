@@ -15,13 +15,13 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zoo
 h2. If you are a developer with a Github account:
 
 h3. Set up SSH to connect to your GitHub account.
+
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
 Host *.github.com
      Hostname github.com
      User git
      Host github.com
      IdentityFile ~/.ssh/ec2
-
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
 
 _Substitute your username for @ekoontz@ in the above._
