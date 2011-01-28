@@ -8,11 +8,11 @@ p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in produ
 
 p. Also feel free to substitute your favorite editor for @emacs@ in the above.
 
-h2. Clone my Zookeeper Repository
+h2. Clone my Zookeeper Repository..
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
 
-h2. If you are a developer with a Github account:
+h2. unless you are a developer with a Github account:
 
 p. Set up SSH to connect to your GitHub account.
 
