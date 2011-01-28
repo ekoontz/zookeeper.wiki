@@ -150,7 +150,7 @@ Client {
        debug=true;
 };
 
-p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working..
+p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._
 
 p. _The zk Client cannot authenticate itself using the ticket cache._
 
