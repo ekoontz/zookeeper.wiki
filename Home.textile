@@ -3,9 +3,6 @@ h1. Up and Running with Secure Zookeeper
 h2. Install Packages  
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
-Loaded plugins: fastestmirror, security
-
-...
 
 p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
 
