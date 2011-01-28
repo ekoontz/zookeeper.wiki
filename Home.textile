@@ -8,18 +8,12 @@ p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in produ
 
 p. Also feel free to substitute your favorite editor for @emacs@ in the above.
 
-h2. Configure SSH To Work With Your Github Account 
+h2. Clone my Zookeeper Repository
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
-Host *.github.com
-     Hostname github.com
-     User git
-     Host github.com
-     IdentityFile ~/.ssh/ec2
+[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
 
-h2. Git Clone Secure Zookeeper  
+h2. Switch to the @sasl@ branch
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
 [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ git checkout sasl
 
