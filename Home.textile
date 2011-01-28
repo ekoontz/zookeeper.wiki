@@ -14,7 +14,7 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zoo
 
 h2. Switch to the @sasl@ branch
 
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ git checkout sasl
 
 h2. Build 
