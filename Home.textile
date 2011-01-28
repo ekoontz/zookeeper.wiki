@@ -59,7 +59,9 @@ WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/zookeeper.keytab zookeeper/localhost
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
 
-h2. Set keytab ownership so that Zookeeper client and principal (running as @ec2-user@) can read them
+h2. Set keytab ownership
+
+p. ..so that Zookeeper client and principal (running as @ec2-user@) can read them
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo chown ec2-user /home/ec2-user/zookeeper/conf/*.keytab
 
