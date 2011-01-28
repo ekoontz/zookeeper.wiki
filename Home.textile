@@ -54,14 +54,14 @@ Principal "zookeeper/localhost@EXAMPLE.COM" created.
 
 h2. Add a Zookeeper client principal
 
-kadmin.local:  addprinc -randkey myzkclient
+bc.. kadmin.local:  addprinc -randkey myzkclient
 WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/zookeeper.keytab zookeeper/localhost
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
 
 h2. Set keytab ownership so that Zookeeper client and principal (running as @ec2-user@) can read them
 
-[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo chown ec2-user /home/ec2-user/zookeeper/conf/*.keytab
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo chown ec2-user /home/ec2-user/zookeeper/conf/*.keytab
 
 h2. Configure Clients to use localhost as KDC 
 
