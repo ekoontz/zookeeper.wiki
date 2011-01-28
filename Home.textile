@@ -84,7 +84,7 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat /etc/krb5.conf | grep loca
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Server 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/zookeeper.keytab zookeeper/server
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/zookeeper.keytab zookeeper/localhost
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ klist
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Client 
