@@ -170,8 +170,6 @@ bc.. 2011-01-27 20:30:58,154 [myid:] - INFO  [SyncThread:0:ZooKeeperServer@576] 
 2011-01-27 20:30:58,326 [myid:] - INFO  [SyncThread:0:FinalRequestProcessor@318] - FinalRequestProcessor:ProcessRequest():Responding to client SASL token.
 2011-01-27 20:30:58,326 [myid:] - INFO  [SyncThread:0:FinalRequestProcessor@326] - Size of client SASL token: 73
 2011-01-27 20:30:58,328 [myid:] - INFO  [SyncThread:0:SaslServerCallbackHandler@226] - Successfully authenticated client: authenticationID=myzkclient@EXAMPLE.COM;  authorizationID=myzkclient@EXAMPLE.COM.
-2011-01-27 20:31:52,161 [myid:] - INFO  [ProcessThread(sid:0 cport:-1)::PrepRequestProcessor@388] - Processed session termination for sessionid: 0x12dc92756790000
-2011-01-27 20:31:52,164 [myid:] - INFO  [NIOServerCxn.Factory:0.0.0.0/0.0.0.0:2181:NIOServerCnxn@968] - Closed socket connection for client /127.0.0.1:33232 which had sessionid 0x12dc92756790000
 
 p. Note the @Successfully authenticated client@ line in the above log output.
 
