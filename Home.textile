@@ -38,6 +38,8 @@ It is important that you NOT FORGET this password.
 Enter KDC database master key: 
 Re-enter KDC database master key to verify: 
 
+h2. Start Kerberos KDC Daemon
+
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo /etc/init.d/krb5kdc start
 
 Starting Kerberos 5 KDC: [60G[[0;32m  OK  [0;39m]
