@@ -57,6 +57,7 @@ h2. Add a Zookeeper client principal
 
 bc.. kadmin.local:  addprinc -randkey myzkclient
 WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
+Principal "myzkclient@EXAMPLE.COM" created.
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
 
 h2. Set keytab files ownership
