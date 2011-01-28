@@ -6,6 +6,8 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk em
 
 p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
 
+p. Also feel free to substitute your favorite editor for @emacs@ in the above.
+
 h2. Configure SSH To Work With Your Github Account 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
