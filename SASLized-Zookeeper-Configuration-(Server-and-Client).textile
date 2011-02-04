@@ -1,10 +1,10 @@
 ||_.DIGEST-MD5|_.Kerberos|
-|_.zoo.cfg|<code>authMech=DIGEST-MD5
+|_.zoo.cfg|<pre>authMech=DIGEST-MD5
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre><code>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
-</code>|
-|_.conf file|<pre><code>/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/kerb-server.conf</pre></code>|
-|_.conf file contents|<pre>Server { o.a.z.auth.DigestLoginModule required user_super="password"}</pre> | Server { ... } |
+</pre>|
+|_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/kerb-server.conf</pre>|
+|_.conf file contents|<pre>Server { o.a.z.auth.DigestLoginModule required user_super="password"}</pre> |<pre>Server { ... }</pre>|
 
