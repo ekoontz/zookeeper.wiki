@@ -7,6 +7,15 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
 |_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file contents|<pre>Server { 
-   org.apache.zookeeper.auth.DigestLoginModule required user_super==="password"==
-}</pre> |<pre>Server { ... }</pre>|
+   org.apache.zookeeper.auth.DigestLoginModule required
+   user_super==="gandalf"==
+   user_eugene==="foobar"==
+}</pre> |<pre>Server {
+   com.sun.security.auth.module.Krb5LoginModule required
+   useKeyTab=true
+   keyTab="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"
+   storeKey=true
+   useTicketChache=false
+   principal="zookeeper/ekoontz.foofers.org"
+}</pre>|
 
