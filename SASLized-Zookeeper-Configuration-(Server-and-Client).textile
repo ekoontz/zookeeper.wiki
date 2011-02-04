@@ -1,5 +1,4 @@
-[BASH]
+
 |one-one|one-two|one-three|
 |two-one|two-two|two-three|
 |three-one|three-two|three-three|
-[/BASH]
