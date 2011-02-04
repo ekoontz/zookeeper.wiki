@@ -24,7 +24,7 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 h2. Zookeeper client
 
 ||_.DIGEST-MD5|_.Kerberos|
-|_.-jaas|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>
+|_.-jaas|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file contents|<pre>Client { 
    org.apache.zookeeper.auth.DigestLoginModule required
