@@ -1,6 +1,6 @@
 ||_.DIGEST-MD5|_.Kerberos|
 |_.zoo.cfg|authMech=DIGEST-MD5|authMech=GSSAPI|
-|_.foo2|bar
+|_.zoo.cfg|authMech=DIGEST-MD5
 baz|bleh|
 |_.foo|bar
 baz|blah|
