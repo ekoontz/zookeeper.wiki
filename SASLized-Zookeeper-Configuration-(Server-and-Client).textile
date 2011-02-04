@@ -1,7 +1,5 @@
 ||_.DIGEST-MD5|_.Kerberos|
-|_.zoo.cfg|
-authMech=DIGEST-MD5
-|authMech=GSSAPI|
+|_.zoo.cfg|authMech=DIGEST-MD5|authMech=GSSAPI|
 |_.foo|bar
 baz|blah|
 |_.conf file|/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/kerb-server.conf|
