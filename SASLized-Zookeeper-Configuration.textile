@@ -17,15 +17,15 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
    useKeyTab=true
    keyTab==="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"==
    storeKey=true
-   useTicketChache=false
+   useTicketCache=false
    principal==="zookeeper/ekoontz.foofers.org"==
 }</pre>|
 
 h2. Zookeeper client
 
 ||_.DIGEST-MD5|_.Kerberos|
-|_.-jaas|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|
-|_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
+|_.-jaas|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>
+|_.conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file contents|<pre>Client { 
    org.apache.zookeeper.auth.DigestLoginModule required
    username==="eugene"==
