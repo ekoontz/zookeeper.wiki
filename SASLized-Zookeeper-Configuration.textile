@@ -1,4 +1,3 @@
-
 h2. Zookeeper Server
 
 ||_.DIGEST-MD5|_.Kerberos|
@@ -25,22 +24,17 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 h2. Zookeeper client
 
 ||_.DIGEST-MD5|_.Kerberos|
-|_.zoo.cfg|<pre>authMech=DIGEST-MD5
-authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
-jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
-authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
-jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
-</pre>|
+|_.-jaas|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|
 |_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
-|_.conf file contents|<pre>Server { 
+|_.conf file contents|<pre>Client { 
    org.apache.zookeeper.auth.DigestLoginModule required
-   user_super==="gandalf"==
-   user_eugene==="foobar"==
-}</pre> |<pre>Server {
+   username==="eugene"==
+   password==="foobar"==
+}</pre> |<pre>Client {
    com.sun.security.auth.module.Krb5LoginModule required
    useKeyTab=true
-   keyTab==="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"==
+   keyTab==="/Users/ekoontz/zookeeper/conf/eugene.keytab"==
    storeKey=true
-   useTicketChache=false
-   principal==="zookeeper/ekoontz.foofers.org"==
+   useTicketCache=false
+   principal==="eugene"==
 }</pre>|
