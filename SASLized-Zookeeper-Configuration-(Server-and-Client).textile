@@ -5,7 +5,7 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
-|_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
+|_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file contents|<pre>Server { 
    org.apache.zookeeper.auth.DigestLoginModule required user_super==="password"==
 }</pre> |<pre>Server { ... }</pre>|
