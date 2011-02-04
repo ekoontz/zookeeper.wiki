@@ -1,6 +1,6 @@
 h2. Introduction
 
-p. Both Server and Client require a SASL configuration file to be passed to them at start-time. For the server, the SASL configuration filename is passed as a key/value line in the <code>zoo.cfg</code> file. For the client, the SASL configuration filename is passed as the <code>-jaas</code> command line argument; for example: <pre>bin/zkCli.sh -server ekoontz.foofers.org -jaas /Users/ekoontz/zookeeper/conf/digest-client.conf</pre>.
+p. Both Zookeeper Server and Client require a SASL configuration file to be passed to them at start-time. For the server, the SASL configuration filename is passed as a key/value line in the <code>zoo.cfg</code> file (as shown below). For the client, the SASL configuration filename is passed as the <code>-jaas</code> command line argument; for example: <pre>bin/zkCli.sh -server ekoontz.foofers.org -jaas /Users/ekoontz/zookeeper/conf/digest-client.conf</pre>.
 
 h2. Zookeeper Server
 
