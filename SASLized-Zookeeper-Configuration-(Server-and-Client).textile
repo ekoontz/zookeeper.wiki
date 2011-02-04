@@ -13,9 +13,9 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 }</pre> |<pre>Server {
    com.sun.security.auth.module.Krb5LoginModule required
    useKeyTab=true
-   keyTab="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"
+   keyTab==="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"==
    storeKey=true
    useTicketChache=false
-   principal="zookeeper/ekoontz.foofers.org"
+   principal==="zookeeper/ekoontz.foofers.org"==
 }</pre>|
 
