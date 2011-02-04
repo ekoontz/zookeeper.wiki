@@ -4,7 +4,7 @@
 authProvider.1=foo
 line1
 line2
-line3|authProvider.1=sasl
+line3|authProvider.1=sasl|
 |_.conf file|/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/kerb-server.conf|
 |_.conf file contents|Server { o.a.z.auth.DigestLoginModule required user_super="password"} | Server { ... } |
 
