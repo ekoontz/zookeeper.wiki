@@ -7,6 +7,6 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
 |_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.conf file contents|<pre>Server { 
-o.a.z.auth.DigestLoginModule required user_super==="password"==
+   org.apache.zookeeper.auth.DigestLoginModule required user_super==="password"==
 }</pre> |<pre>Server { ... }</pre>|
 
