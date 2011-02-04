@@ -1,8 +1,8 @@
 ||_.DIGEST-MD5|_.Kerberos|
 |_.zoo.cfg|authMech=DIGEST-MD5|authMech=GSSAPI|
 |_.zoo.cfg|authMech=DIGEST-MD5
-authProvider.1=foo
-line1
+authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
+jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf
 line2
 line3|authProvider.1=sasl
 kline1
