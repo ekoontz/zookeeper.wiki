@@ -1,4 +1,5 @@
-h1. Zookeeper Server
+
+h2. Zookeeper Server
 
 ||_.DIGEST-MD5|_.Kerberos|
 |_.zoo.cfg|<pre>authMech=DIGEST-MD5
