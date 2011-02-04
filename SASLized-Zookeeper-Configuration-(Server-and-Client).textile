@@ -1,3 +1,6 @@
+||DIGEST-MD5|Kerberos|
+|zoo.cfg|authMech=DIGEST-MD5|..|
+
 
 |one-one|one-two|one-three|
 |two-one|two-two|two-three|
