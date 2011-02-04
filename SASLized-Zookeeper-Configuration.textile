@@ -1,3 +1,7 @@
+h2. Introduction
+
+p. Both Server and Client require a SASL configuration file to be passed to them at start-time. For the server, the SASL configuration filename is passed as a key/value line in the <code>zoo.cfg</code> file. For the client, the SASL configuration filename is passed as the <code>-jaas</code> command line argument; for example: <pre>bin/zkCli.sh -server ekoontz.foofers.org -jaas /Users/ekoontz/zookeeper/conf/digest-client.conf</pre>.
+
 h2. Zookeeper Server
 
 ||_.DIGEST-MD5|_.Kerberos|
@@ -7,8 +11,8 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
-|_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
-|_.conf file contents|<pre>Server { 
+|_.SASL conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
+|_.SASL conf file contents|<pre>Server { 
    org.apache.zookeeper.auth.DigestLoginModule required
    user_super==="gandalf"==
    user_eugene==="foobar"==
@@ -24,8 +28,8 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 h2. Zookeeper client
 
 ||_.DIGEST-MD5|_.Kerberos|
-|_.conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-client.conf</pre>|
-|_.conf file contents|<pre>Client { 
+|_.SASL conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-client.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-client.conf</pre>|
+|_.SASL conf file contents|<pre>Client { 
    org.apache.zookeeper.auth.DigestLoginModule required
    username==="eugene"==
    password==="foobar"==
