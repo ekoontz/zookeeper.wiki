@@ -6,7 +6,7 @@ authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
 |_.conf file|<pre>/Users/ekoontz/zoookeeper/conf/digest-server.conf|/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
-|_.conf file contents|<pre>Server { 
+|_.conf file contents|<pre><code>Server { 
 o.a.z.auth.DigestLoginModule required user_super="password"
-}</pre> |<pre>Server { ... }</pre>|
+}</pre> |<pre>Server { ... }</code></pre>|
 
