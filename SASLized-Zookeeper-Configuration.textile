@@ -17,15 +17,15 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 |_.SASL conf file contents|<pre>Server { 
    org.apache.zookeeper.auth.DigestLoginModule required
    user_super==="gandalf"==
-   user_eugene==="foobar"==
-}</pre> |<pre>Server {
+   user_eugene==="foobar"==;
+};</pre> |<pre>Server {
    com.sun.security.auth.module.Krb5LoginModule required
    useKeyTab=true
    keyTab==="/Users/ekoontz/zookeeper/conf/zookeeper.keytab"==
    storeKey=true
    useTicketCache=false
-   principal==="zookeeper/ekoontz.foofers.org"==
-}</pre>|
+   principal==="zookeeper/ekoontz.foofers.org"==;
+};</pre>|
 
 h2. Zookeeper client
 
@@ -34,12 +34,12 @@ h2. Zookeeper client
 |_.SASL conf file contents|<pre>Client { 
    org.apache.zookeeper.auth.DigestLoginModule required
    username==="eugene"==
-   password==="foobar"==
-}</pre> |<pre>Client {
+   password==="foobar"==;
+};</pre> |<pre>Client {
    com.sun.security.auth.module.Krb5LoginModule required
    useKeyTab=true
    keyTab==="/Users/ekoontz/zookeeper/conf/eugene.keytab"==
    storeKey=true
    useTicketCache=false
-   principal==="eugene"==
-}</pre>|
+   principal==="eugene"==;
+};</pre>|
