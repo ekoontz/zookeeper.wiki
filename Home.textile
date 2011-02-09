@@ -1,4 +1,5 @@
 h1. Up and Running with Secure Zookeeper
+
 h2. Introduction
 
 p. The following assumes a blank Linux installation, specifically, I wrote this using the Amazon Linux AMI instance type.
