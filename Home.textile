@@ -126,15 +126,14 @@ dataDir=/home/ec2-user/zk-data
 clientPort=2181
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 
+p. _Note that, as we've configured it here, a single JAAS configuration file, @conf/jaas.conf@ is used for SASL authentication by both the Client and Server. See usages below of @export JVMFLAGS@ to see how to specify the location of the JAAS configuration file.
+
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
-       org.apache.zookeeper.server.auth.DigestLoginModule required
-       user_super="test";
+
 };
 Client {
-       org.apache.zookeeper.server.auth.DigestLoginModule required
-       username="super"
-       password="test";
+
 };
 
 h2. Start Zookeeper Server 
