@@ -173,9 +173,11 @@ running  in standalone mode
 
 p. At the bottom of your console you should see:
 
-bc.. 2011-02-09 21:19:17,260 [myid:] - INFO  [main:ServerCnxnFactory@204] - Using java.security.auth.login.config=/home/ec2-user/zookeeper/conf/jaas.conf for doing server-side subject authentication.
+bc.. 2011-02-09 21:19:17,260 [myid:] - INFO  [main:ServerCnxnFactory@204] - Using java.security.auth.login.config=/h
+ome/ec2-user/zookeeper/conf/jaas.conf for doing server-side subject authentication.
 2011-02-09 21:19:17,323 [myid:] - INFO  [main:ServerCnxnFactory@212] - Server successfully authenticated.
-2011-02-09 21:19:17,347 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/snapshot.0
+2011-02-09 21:19:17,347 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/snaps
+hot.0
 2011-02-09 21:19:17,351 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
  
 h2. (in shell #2) Configure Zookeeper Client 
