@@ -170,42 +170,15 @@ Using config: bin/../conf/zoo.cfg
 2011-01-27 20:25:54,413 [myid:] - INFO  [main:QuorumPeerConfig@94] - Reading configuration from: bin/../conf/zoo.cfg
 2011-01-27 20:25:54,417 [myid:] - WARN  [main:QuorumPeerMain@106] - Either no config or no quorum defined in config, 
 running  in standalone mode
-2011-01-27 20:25:54,429 [myid:] - INFO  [main:QuorumPeerConfig@94] - Reading configuration from: bin/../conf/zoo.cfg
-2011-01-27 20:25:54,430 [myid:] - INFO  [main:ZooKeeperServerMain@97] - Starting server
-2011-01-27 20:25:54,437 [myid:] - INFO  [main:Environment@97] - Server environment:zookeeper.version=3.4.0--1, built 
-on 01/27/2011 19:50 GMT
-2011-01-27 20:25:54,437 [myid:] - INFO  [main:Environment@97] - Server environment:host.name=domU-12-31-39-0E-7D-D1.c
-ompute-1.internal
-2011-01-27 20:25:54,438 [myid:] - INFO  [main:Environment@97] - Server environment:java.version=1.6.0_20
-2011-01-27 20:25:54,438 [myid:] - INFO  [main:Environment@97] - Server environment:java.vendor=Sun Microsystems Inc.
-2011-01-27 20:25:54,438 [myid:] - INFO  [main:Environment@97] - Server environment:java.home=/usr/lib/jvm/java-1.6.0-
-openjdk-1.6.0.0.x86_64/jre
-2011-01-27 20:25:54,439 [myid:] - INFO  [main:Environment@97] - Server environment:java.class.path=bin/../build/class
-es:bin/../build/lib/netty-3.2.2.Final.jar:bin/../build/lib/log4j-1.2.15.jar:bin/../build/lib/jline-0.9.94.jar:bin
-/../zookeeper-*.jar:bin/../lib/*.jar:bin/../src/java/lib/ivy-2.1.0.jar:bin/../conf:
-2011-01-27 20:25:54,439 [myid:] - INFO  [main:Environment@97] - Server environment:java.library.path=/usr/lib/jvm/jav
-a-1.6.0-openjdk-1.6.0.0.x86_64/jre/lib/amd64/server:/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64/jre/lib/amd64:/usr
-/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64/jre/../lib/amd64:/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/
-lib
-2011-01-27 20:25:54,439 [myid:] - INFO  [main:Environment@97] - Server environment:java.io.tmpdir=/tmp
-2011-01-27 20:25:54,440 [myid:] - INFO  [main:Environment@97] - Server environment:java.compiler=<NA>
-2011-01-27 20:25:54,440 [myid:] - INFO  [main:Environment@97] - Server environment:os.name=Linux
-2011-01-27 20:25:54,441 [myid:] - INFO  [main:Environment@97] - Server environment:os.arch=amd64
-2011-01-27 20:25:54,441 [myid:] - INFO  [main:Environment@97] - Server environment:os.version=2.6.34.7-56.40.amzn1.x8
-6_64
-2011-01-27 20:25:54,441 [myid:] - INFO  [main:Environment@97] - Server environment:user.name=ec2-user
-2011-01-27 20:25:54,442 [myid:] - INFO  [main:Environment@97] - Server environment:user.home=/home/ec2-user
-2011-01-27 20:25:54,442 [myid:] - INFO  [main:Environment@97] - Server environment:user.dir=/home/ec2-user/zookeeper
-2011-01-27 20:25:54,447 [myid:] - INFO  [main:ZooKeeperServer@712] - tickTime set to 2000
-2011-01-27 20:25:54,457 [myid:] - INFO  [main:ZooKeeperServer@721] - minSessionTimeout set to -1
-2011-01-27 20:25:54,457 [myid:] - INFO  [main:ZooKeeperServer@730] - maxSessionTimeout set to -1
-2011-01-27 20:25:54,532 [myid:] - INFO  [main:ZooKeeperServerMain@170] - Zookeeper Quorum member successfully SASL-au
-thenticated.
-2011-01-27 20:25:54,535 [myid:] - INFO  [main:NIOServerCnxnFactory@95] - binding to port 0.0.0.0/0.0.0.0:2181
-2011-01-27 20:25:54,546 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/snapsh
-ot.0
-2011-01-27 20:25:54,550 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
+.._etc_
 
+p. At the bottom of your console you should see:
+
+bc..2011-02-09 21:19:17,260 [myid:] - INFO  [main:ServerCnxnFactory@204] - Using java.security.auth.login.config=/home/ec2-user/zookeeper/conf/jaas.conf for doing server-side subject authentication.
+2011-02-09 21:19:17,323 [myid:] - INFO  [main:ServerCnxnFactory@212] - Server successfully authenticated.
+2011-02-09 21:19:17,347 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/snapshot.0
+2011-02-09 21:19:17,351 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
+ 
 h2. (in shell #2) Configure Zookeeper Client 
 
 p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._
