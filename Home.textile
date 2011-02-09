@@ -126,7 +126,7 @@ dataDir=/home/ec2-user/zk-data
 clientPort=2181
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 
-bc..[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
        org.apache.zookeeper.server.auth.DigestLoginModule required
        user_super="test";
@@ -174,17 +174,6 @@ Using config: bin/../conf/zoo.cfg
 2011-01-27 20:25:54,550 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
 
 h2. (in shell #2) Configure Zookeeper Client 
-
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
-Server {
-       org.apache.zookeeper.server.auth.DigestLoginModule required
-       user_super="test";
-};
-Client {
-       org.apache.zookeeper.server.auth.DigestLoginModule required
-       username="super"
-       password="test";
-};
 
 p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._
 
