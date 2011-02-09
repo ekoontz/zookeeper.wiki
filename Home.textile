@@ -125,14 +125,15 @@ syncLimit=5
 dataDir=/home/ec2-user/zk-data
 clientPort=2181
 
-[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/server.conf
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
-       com.sun.security.auth.module.Krb5LoginModule required
-       useKeyTab=true
-       keyTab="/home/ec2-user/zookeeper/conf/zookeeper.keytab"
-       storeKey=true
-       useTicketCache=false
-       principal="zookeeper/localhost";
+       org.apache.zookeeper.server.auth.DigestLoginModule required
+       user_super="test";
+};
+Client {
+       org.apache.zookeeper.server.auth.DigestLoginModule required
+       username="super"
+       password="test";
 };
 
 h2. Start Zookeeper Server 
