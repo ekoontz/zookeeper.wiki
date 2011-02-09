@@ -1,8 +1,11 @@
 h1. Up and Running with Secure Zookeeper
+h2. Introduction
+
+p. The following assumes a blank Linux installation, specifically, I wrote this using the Amazon Linux AMI instance type.
 
 h2. Install Packages  
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum install java-1.6.0-openjdk emacs git ant krb5-server
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ sudo yum -y install java-1.6.0-openjdk emacs git ant krb5-server
 
 p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in production._
 
@@ -33,7 +36,7 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
 
 h2. Build 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JAVA_HOME=/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JAVA_HOME=/usr/lib/jvm/java-openjdk
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export PATH=$JAVA_HOME/bin:$PATH
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ ant clean compile
 
@@ -52,7 +55,7 @@ h2. Start Kerberos KDC Daemon
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo /etc/init.d/krb5kdc start
 
-Starting Kerberos 5 KDC: [60G[[0;32m  OK  [0;39m]
+Starting Kerberos 5 KDC: [  OK  ]
 
 h2. Add Zookeeper Server principal
 
@@ -65,7 +68,7 @@ kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/zookeeper.keytab zookeeper
 
 h2. Add a Zookeeper client principal
 
-bc.. kadmin.local:  addprinc -randkey myzkclient
+bc. kadmin.local:  addprinc -randkey myzkclient
 WARNING: no policy specified for myzkclient@EXAMPLE.COM; defaulting to no policy
 Principal "myzkclient@EXAMPLE.COM" created.
 kadmin.local:  ktadd -k /home/ec2-user/zookeeper/conf/myzkclient.keytab myzkclient
@@ -78,9 +81,29 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo chown ec2-user /home/ec2-
 
 h2. Configure Clients to use localhost as KDC 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat /etc/krb5.conf | grep localhost 
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat /etc/krb5.conf 
+[logging]
+ default = FILE:/var/log/krb5libs.log
+ kdc = FILE:/var/log/krb5kdc.log
+ admin_server = FILE:/var/log/kadmind.log
+
+[libdefaults]
+ default_realm = EXAMPLE.COM
+ dns_lookup_realm = false
+ dns_lookup_kdc = false
+ ticket_lifetime = 24h
+ renew_lifetime = 7d
+ forwardable = true
+
+[realms]
+ EXAMPLE.COM = {
   kdc = localhost
   admin_server = localhost
+ }
+
+[domain_realm]
+ .example.com = EXAMPLE.COM
+ example.com = EXAMPLE.COM
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Server 
 
