@@ -149,7 +149,15 @@ Client {
 h2. Start Zookeeper Server 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/conf/jaas.conf"
-[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
+
+p. Test execution command-line with @print-cmd@:
+
+bc.. [[ec2-user@domU-12-31-39-14-39-61 zookeeper]$ bin/zkServer.sh print-cmd
+JMX enabled by default
+Using config: bin/../conf/zoo.cfg
+java -Dzookeeper.log.dir="." -Dzookeeper.root.logger="INFO,CONSOLE" -cp "bin/../build/classes:bin/../build/lib/netty-3.2.2.Final.jar:bin/../build/lib/log4j-1.2.15.jar:bin/../build/lib/jline-0.9.94.jar:bin/../zookeeper-*.jar:bin/../lib/*.jar:bin/../src/java/lib/ivy-2.1.0.jar:bin/../conf:" -Djava.security.auth.login.config=/home/ec2-user/conf/jaas.conf -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.local.only=false org.apache.zookeeper.server.quorum.QuorumPeerMain "bin/../conf/zoo.cfg"
+
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
 
 JMX enabled by default
 
