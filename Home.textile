@@ -125,7 +125,6 @@ syncLimit=5
 dataDir=/home/ec2-user/zk-data
 clientPort=2181
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
-
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
        org.apache.zookeeper.server.auth.DigestLoginModule required
@@ -139,7 +138,8 @@ Client {
 
 h2. Start Zookeeper Server 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/conf/jaas.conf"
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkServer.sh start-foreground
 
 JMX enabled by default
 
@@ -193,7 +193,8 @@ p. _It might be my configuration is mistaken; thanks for any help on this._
 
 h2. (in shell #2) Start Zookeeper Client 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181 -jaas conf/client.conf
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/conf/jaas.conf"
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181 -jaas conf/client.conf
 
 h2. (in shell #1) Watch client activity in Zookeeper Server log: 
 
