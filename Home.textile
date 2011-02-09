@@ -124,6 +124,7 @@ initLimit=10
 syncLimit=5
 dataDir=/home/ec2-user/zk-data
 clientPort=2181
+authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
