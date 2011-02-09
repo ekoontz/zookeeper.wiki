@@ -181,7 +181,8 @@ ompute-1.internal
 2011-01-27 20:25:54,438 [myid:] - INFO  [main:Environment@97] - Server environment:java.home=/usr/lib/jvm/java-1.6.0-
 openjdk-1.6.0.0.x86_64/jre
 2011-01-27 20:25:54,439 [myid:] - INFO  [main:Environment@97] - Server environment:java.class.path=bin/../build/class
-es:bin/../build/lib/netty-3.2.2.Final.jar:bin/../build/lib/log4j-1.2.15.jar:bin/../build/lib/jline-0.9.94.jar:bin/../zookeeper-*.jar:bin/../lib/*.jar:bin/../src/java/lib/ivy-2.1.0.jar:bin/../conf:
+es:bin/../build/lib/netty-3.2.2.Final.jar:bin/../build/lib/log4j-1.2.15.jar:bin/../build/lib/jline-0.9.94.jar:bin
+/../zookeeper-*.jar:bin/../lib/*.jar:bin/../src/java/lib/ivy-2.1.0.jar:bin/../conf:
 2011-01-27 20:25:54,439 [myid:] - INFO  [main:Environment@97] - Server environment:java.library.path=/usr/lib/jvm/jav
 a-1.6.0-openjdk-1.6.0.0.x86_64/jre/lib/amd64/server:/usr/lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64/jre/lib/amd64:/usr
 /lib/jvm/java-1.6.0-openjdk-1.6.0.0.x86_64/jre/../lib/amd64:/usr/java/packages/lib/amd64:/usr/lib64:/lib64:/lib:/usr/
