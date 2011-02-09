@@ -192,7 +192,7 @@ p. _It might be my configuration is mistaken; thanks for any help on this._
 h2. (in shell #2) Start Zookeeper Client 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/zookeeper/conf/jaas.conf"
-[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181 -jaas conf/client.conf
+[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181
 
 h2. (in shell #1) Watch client activity in Zookeeper Server log: 
 
