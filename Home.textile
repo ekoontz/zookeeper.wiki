@@ -22,7 +22,7 @@ h2. Clone my Zookeeper Repository..
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
 
-h2. unless you are a developer with a Github account,
+h2. ..unless you are a developer with a Github account,
 
 p. in which case, set up SSH to connect to your GitHub account.
 
