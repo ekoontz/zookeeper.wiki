@@ -12,6 +12,10 @@ p. _Note that we would use the Sun JDK (as opposed to OpenJDK as above) in produ
 
 p. Also feel free to substitute your favorite editor for @emacs@ in the above.
 
+p. If you are a developer, add to the install line:
+
+bc.. ant-junit
+
 h2. Clone my Zookeeper Repository..
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
