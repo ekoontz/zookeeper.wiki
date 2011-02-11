@@ -16,6 +16,8 @@ p. If you are a developer, add to the install line:
 
 bc.. ant-junit
 
+p. .. so that you can run @ant test@.
+
 h2. Clone my Zookeeper Repository..
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
