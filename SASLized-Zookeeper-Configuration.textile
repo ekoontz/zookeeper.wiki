@@ -18,6 +18,11 @@ jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
    org.apache.zookeeper.auth.DigestLoginModule required
    user_super==="gandalf"==
    user_eugene==="foobar"==;
+};
+Client {
+   org.apache.zookeeper.auth.DigestLoginModule required
+   username==="eugene"==
+   password==="foobar"==;
 };</pre> |<pre>Server {
    com.sun.security.auth.module.Krb5LoginModule required
    useKeyTab=true
