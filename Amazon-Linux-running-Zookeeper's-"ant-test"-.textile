@@ -6,6 +6,3 @@ bc.. $ git clone git://github.com/ekoontz/zookeeper.git
 $ cd zookeeper
 $ git checkout sasl
 $ ant clean test
-
-
-
