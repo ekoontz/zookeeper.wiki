@@ -9,7 +9,7 @@ h2. Zookeeper Server
 ||_.DIGEST-MD5|_.Kerberos|
 |_.zoo.cfg|<pre>authMech=DIGEST-MD5
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider|
--jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
+|-jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 </pre>|
 |_.SASL conf file contents|<pre>Server { 
