@@ -1,3 +1,4 @@
+h1. Get Yum prerequisites
 bc.. $ sudo yum -y install java-1.6.0-openjdk emacs git ant ant-junit automake \
 autoconf gcc.x86_64 gcc-c++.x86_64 libtool.x86_64 
 
