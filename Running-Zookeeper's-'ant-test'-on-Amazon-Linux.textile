@@ -22,4 +22,6 @@ h2. Run Zookeeper @ant test@
 bc.. $ git clone git://github.com/ekoontz/zookeeper.git
 $ cd zookeeper
 $ git checkout sasl
+$ export JAVA_HOME=/usr/lib/jvm/java-openjdk
+$ export PATH=$JAVA_HOME/bin:$PATH
 $ ant clean test
