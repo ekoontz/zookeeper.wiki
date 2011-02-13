@@ -9,7 +9,8 @@ p. _note from some of the above packages that we're using the 64-bit Amazon Linu
 
 h2. Get cppunit from sourceforge (currently 1.12.1 is the latest):
 
-bc.. $ wget http://sourceforge.net/settings/mirror_choices?projectname=cppunit&filename=cppunit/1.12.1/cppunit-1.12.1.tar.gz
+bc.. $ wget "http://sourceforge.net/settings/mirror_choices?projectname=cppunit&filename=\
+cppunit/1.12.1/cppunit-1.12.1.tar.gz"
 
 h3. Build cppunit with the appropriate flags:
 
