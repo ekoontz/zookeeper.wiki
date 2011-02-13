@@ -1,8 +1,8 @@
 h2. Introduction
 
-p. Both Zookeeper Server and Client require a SASL configuration file to be passed to them at start-time. For the client, the SASL configuration filename is passed as the <code>-jaas</code> command line argument; for example: <pre>bin/zkCli.sh -server ekoontz.foofers.org -jaas /Users/ekoontz/zookeeper/conf/digest-client.conf</pre>.
+p. Both Zookeeper Server and Client require a SASL configuration file to be made available through the @java.security.auth.login.config@ JVM system property.
 
-p. For the server, the SASL configuration filename is passed as a key/value line in the <code>zoo.cfg</code> file (as shown below in the following section).
+p. For the server, the SASL authentication provider must be provided as a @authProvider@ key/value line in the <code>zoo.cfg</code> file (as shown below in the following section).
 
 h2. Zookeeper Server
 
@@ -11,9 +11,7 @@ h2. Zookeeper Server
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 jaas.conf=/Users/ekoontz/zookeeper/conf/digest-server.conf|<pre>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
-jaas.conf=/Users/ekoontz/zookeeper/conf/gssapi-server.conf
 </pre>|
-|_.SASL conf file|<pre>/Users/ekoontz/zookeeper/conf/digest-server.conf</pre>|<pre>/Users/ekoontz/zookeeper/conf/gssapi-server.conf</pre>|
 |_.SASL conf file contents|<pre>Server { 
    org.apache.zookeeper.auth.DigestLoginModule required
    user_super==="gandalf"==
@@ -30,7 +28,16 @@ Client {
    storeKey=true
    useTicketCache=false
    principal==="zookeeper/ekoontz.foofers.org"==;
-};</pre>|
+};
+Client {
+   com.sun.security.auth.module.Krb5LoginModule required
+   useKeyTab=true
+   keyTab==="/Users/ekoontz/zookeeper/conf/eugene.keytab"==
+   storeKey=true
+   useTicketCache=false
+   principal==="eugene"==;
+};
+</pre>|
 
 h2. Zookeeper client
 
