@@ -8,7 +8,7 @@ h2. Zookeeper Server
 
 ||_.DIGEST-MD5|_.Kerberos|
 |_.zoo.cfg|<pre>authMech=DIGEST-MD5
-authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider</pre>|
+authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider</pre>
 |<pre>authMech=GSSAPI
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 </pre>|
