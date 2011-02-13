@@ -132,7 +132,7 @@ dataDir=/home/ec2-user/zk-data
 clientPort=2181
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
 
-p. _Note that, as we've configured it here, a single JAAS configuration file, @conf/jaas.conf@ is used for SASL authentication by both the Client and Server. See usages below of @export JVMFLAGS@ to see how to specify the location of the JAAS configuration file._
+p. _Note that, as we've configured it here, a single JAAS configuration file, @conf/jaas.conf@ is used for SASL authentication by both the Client and Server. Below we use @export JVMFLAGS@ to specify the location of this JAAS configuration file. The two configuration sections "Client" and "Server" need not be in the same file, however: if you want to separate them, simply use different values for the @-Djava.security.auth.login.config@ in the respective @export JVMFLAGS@ shell commands._
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
@@ -197,7 +197,8 @@ p. _It might be my configuration is mistaken; thanks for any help on this._
 
 h2. (in shell #2) Start Zookeeper Client 
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/zookeeper/conf/jaas.conf"
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/z
+ookeeper/conf/jaas.conf"
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181
 
 h2. (in shell #1) Watch client activity in Zookeeper Server log: 
