@@ -7,7 +7,7 @@ p. _note from some of the above packages that we're using the 64-bit Amazon Linu
 
 h2. Get cppunit from sourceforge
 
-p. Currently 1.12.1 is the latest cppunit version available. Wget this file from Sourceforge:http://sourceforge.net/settings/mirror_choices?projectname=cppunit&filename=cppunit/1.12.1/cppunit-1.12.1.tar.gz.
+p. Currently 1.12.1 is the latest cppunit version available. Wget this file from "Sourceforge":http://sourceforge.net/settings/mirror_choices?projectname=cppunit&filename=cppunit/1.12.1/cppunit-1.12.1.tar.gz.
 
 h3. Build cppunit with the appropriate flags
 
