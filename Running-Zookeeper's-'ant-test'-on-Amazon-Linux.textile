@@ -12,7 +12,7 @@ p. Currently 1.12.1 is the latest cppunit version available. Wget this file from
 h3. Build cppunit with the appropriate flags
 
 bc.. $ tar xfz cpp-unit-1.12.1.tar.gz
-$ cd cppunit-1.12.1 && ./configure --prefix=/usr --with-pic=yes && make
+$ cd cppunit-1.12.1 && ./configure --with-pic=yes && make
 $ sudo make install
 
 p. _The @--with-pic=yes@ is necessary if you are running 64-bit Linux._
@@ -23,5 +23,7 @@ bc.. $ git clone git://github.com/ekoontz/zookeeper.git
 $ cd zookeeper
 $ git checkout sasl
 $ export JAVA_HOME=/usr/lib/jvm/java-openjdk
-$ export PATH=$JAVA_HOME/bin:$PATH
+$ export PATH=$JAVA_HOME/bin:/usr/local/bin:$PATH
 $ ant clean test
+
+p. Note the @/usr/local/bin@ above which is necessary for cppunit's @cppunit-config@ to be found.
