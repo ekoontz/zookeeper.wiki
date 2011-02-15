@@ -189,11 +189,7 @@ snapshot.0
  
 h2. (in shell #2) Configure Zookeeper Client 
 
-p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._
-
-p. _The zk Client cannot authenticate itself using the ticket cache._
-
-p. _It might be my configuration is mistaken; thanks for any help on this._
+p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._ This seems to be due to a bug in the relevant Java libraries when parsing ticket cache. See the "Kerberos development list":http://comments.gmane.org/gmane.comp.encryption.kerberos.devel/9261 for more information.
 
 h2. (in shell #2) Start Zookeeper Client 
 
