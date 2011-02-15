@@ -12,7 +12,7 @@ p. Currently 1.12.1 is the latest cppunit version available. @wget@ this file fr
 h3. Build cppunit with the appropriate flags
 
 bc.. $ tar xfz cpp-unit-1.12.1.tar.gz
-$ cd cppunit-1.12.1 && ./configure --with-pic=yes && make
+$ cd cppunit-1.12.1 && ./configure --with-pic=yes --prefix=/usr && make
 $ sudo make install
 
 p. _The @--with-pic=yes@ is necessary if you are running 64-bit Linux._
@@ -26,7 +26,5 @@ $ git checkout sasl
 p. _@sasl@ is the branch I'm interested in, where I'm working on "ZOOKEEPER-938":https://issues.apache.org/jira/browse/ZOOKEEPER-938_.
 
 bc.. $ export JAVA_HOME=/usr/lib/jvm/java-openjdk
-$ export PATH=$JAVA_HOME/bin:/usr/local/bin:$PATH
+$ export PATH=$JAVA_HOME/bin:$PATH
 $ ant clean test
-
-p. Note the @/usr/local/bin@ above which is necessary for cppunit's @cppunit-config@ to be found.
