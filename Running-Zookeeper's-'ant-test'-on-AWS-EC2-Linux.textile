@@ -3,7 +3,7 @@ h2. Get Yum prerequisites
 bc.. $ sudo yum -y install java-1.6.0-openjdk emacs git ant ant-junit automake \
 autoconf gcc.x86_64 gcc-c++.x86_64 libtool.x86_64 
 
-p. _note from some of the above packages that we're using the 64-bit Amazon Linux architecture._
+p. _Note that from some of the above package names, that we're using the 64-bit Amazon Linux architecture._
 
 h2. Get cppunit from sourceforge
 
@@ -23,7 +23,7 @@ bc.. $ git clone git://github.com/ekoontz/zookeeper.git
 $ cd zookeeper
 $ git checkout sasl 
 
-p. @sasl@ is the branch I'm interested in, where I'm working on "ZOOKEEPER-938":https://issues.apache.org/jira/browse/ZOOKEEPER-938
+p. _@sasl@ is the branch I'm interested in, where I'm working on "ZOOKEEPER-938":https://issues.apache.org/jira/browse/ZOOKEEPER-938_
 
 bc.. $ export JAVA_HOME=/usr/lib/jvm/java-openjdk
 $ export PATH=$JAVA_HOME/bin:/usr/local/bin:$PATH
