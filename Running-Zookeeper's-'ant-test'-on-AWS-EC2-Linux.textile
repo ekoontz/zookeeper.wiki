@@ -23,7 +23,7 @@ bc.. $ git clone git://github.com/ekoontz/zookeeper.git
 $ cd zookeeper
 $ git checkout sasl 
 
-p. _@sasl@ is the branch I'm interested in, where I'm working on "ZOOKEEPER-938":https://issues.apache.org/jira/browse/ZOOKEEPER-938_
+p. _@sasl@ is the branch I'm interested in, where I'm working on "ZOOKEEPER-938":https://issues.apache.org/jira/browse/ZOOKEEPER-938_.
 
 bc.. $ export JAVA_HOME=/usr/lib/jvm/java-openjdk
 $ export PATH=$JAVA_HOME/bin:/usr/local/bin:$PATH
