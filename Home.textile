@@ -16,7 +16,7 @@ p. If you are a developer, add to the install line:
 
 bc.. ant-junit
 
-p. .. so that you can run @ant test@.
+p. .. so that you can run @ant test@. In fact, you will not be able to run the complete @ant test@ unless you install a lot of other C++-related packages; see [[Running Zookeeper's 'ant test' on AWS EC2 Linux]].
 
 h2. Clone my Zookeeper Repository..
 
