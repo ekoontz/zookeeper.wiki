@@ -1,7 +1,7 @@
 h2. Get Yum prerequisites
 
 bc.. $ sudo yum -y install java-1.6.0-openjdk emacs git ant ant-junit automake \
-autoconf gcc.x86_64 gcc-c++.x86_64 libtool.x86_64 
+autoconf gcc.x86_64 gcc-c++.x86_64 libtool.x86_64 make
 
 p. _Note that from some of the above package names, that we're using the 64-bit Amazon Linux architecture._
 
