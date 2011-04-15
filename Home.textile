@@ -170,6 +170,8 @@ Client {
        debug=true;
 };
 
+p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._ This seems to be due to a bug in the relevant Java libraries when parsing ticket cache. See "this thread on the Kerberos development mailing list":http://comments.gmane.org/gmane.comp.encryption.kerberos.devel/9261 for more information.
+
 h2. Start Zookeeper Server 
 
 p. Test execution command-line with @print-cmd@:
@@ -201,10 +203,6 @@ ome/ec2-user/zookeeper/conf/jaas.conf for doing server-side subject authenticati
 2011-02-09 21:19:17,347 [myid:] - INFO  [main:FileSnap@82] - Reading snapshot /home/ec2-user/zk-data/version-2/
 snapshot.0
 2011-02-09 21:19:17,351 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
- 
-h2. (in shell #2) Configure Zookeeper Client 
-
-p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._ This seems to be due to a bug in the relevant Java libraries when parsing ticket cache. See "this thread on the Kerberos development mailing list":http://comments.gmane.org/gmane.comp.encryption.kerberos.devel/9261 for more information.
 
 h2. (in shell #2) Start Zookeeper Client 
 
