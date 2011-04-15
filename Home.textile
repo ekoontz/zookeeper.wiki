@@ -218,7 +218,7 @@ bc.. 2011-04-15 18:58:54,422 [myid:] - INFO  [NIOServerCxn.Factory:0.0.0.0/0.0.0
 
 p. Note the @Successfully authenticated client@ line in the above log output.
 
-h2. (in shell #2) Create a node that only @myzkclient@EXAMPLE.COM@ can read.
+h2. (in shell #2) Create a node that only a certain SASL-authenticated client can read
 
 bc.. [zk: (CONNECTED) 5] create /test content sasl:myzkclient@EXAMPLE.COM:cdwra
 [zk: (CONNECTED) 6] getAcl /test3
