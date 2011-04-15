@@ -116,11 +116,23 @@ h2. Test Kerberos Authentication with KDC : Zookeeper Server
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/zookeeper.keytab zookeeper/localhost
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ klist
+Ticket cache: FILE:/tmp/krb5cc_222
+Default principal: zookeeper/localhost@EXAMPLE.COM
+
+Valid starting     Expires            Service principal
+04/15/11 18:37:20  04/16/11 18:37:20  krbtgt/EXAMPLE.COM@EXAMPLE.COM
+	renew until 04/15/11 18:37:20
 
 h2. Test Kerberos Authentication with KDC : Zookeeper Client 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ kinit -k -t conf/myzkclient.keytab  myzkclient
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ klist
+Ticket cache: FILE:/tmp/krb5cc_222
+Default principal: myzkclient@EXAMPLE.COM
+
+Valid starting     Expires            Service principal
+04/15/11 18:37:20  04/16/11 18:37:31  krbtgt/EXAMPLE.COM@EXAMPLE.COM
+	renew until 04/15/11 18:37:31
 
 h2. Configure Zookeeper Server 
 
