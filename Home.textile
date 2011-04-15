@@ -143,8 +143,14 @@ syncLimit=5
 dataDir=/home/ec2-user/zk-data
 clientPort=2181
 authProvider.1=org.apache.zookeeper.server.auth.SASLAuthenticationProvider
+jaasLoginRenew=3600000
 
-p. _Note that, as we've configured it here, a single JAAS configuration file, @conf/jaas.conf@ is used for SASL authentication by both the Client and Server. Below we use @export JVMFLAGS@ to specify the location of this JAAS configuration file. The two configuration sections "Client" and "Server" need not be in the same file, however: if you want to separate them, simply use different values for the @-Djava.security.auth.login.config@ in the respective @export JVMFLAGS@ shell commands._
+p. The @jaasLoginRenew@ line in the above will cause the Zookeeper to renew its Kerberos ticket once an hour (3,600,000 milliseconds = 3600 seconds = 60 minutes).
+
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/java.env
+export JVMFLAGS="-Djava.security.auth.login.config=/home/ec2-user/zookeeper/conf/jaas.conf"
+
+p. Note that, as we've configured it here, a single JAAS configuration file, @conf/jaas.conf@ is used for SASL authentication by both the Client and Server. Below we use @export JVMFLAGS@ to specify the location of this JAAS configuration file. The two configuration sections "Client" and "Server" need not be in the same file, however: if you want to separate them, simply use different values for the @-Djava.security.auth.login.config@ in separate @SERVER_JVMFLAGS@ and @CLIENT_JVMFLAGS@ lines in @java.env@.
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ cat conf/jaas.conf
 Server {
