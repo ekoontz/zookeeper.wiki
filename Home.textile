@@ -170,7 +170,7 @@ Client {
        debug=true;
 };
 
-p. _Note that I am using keytabs for clients: for some reason, @useTicketCache=true@ is not working._ This seems to be due to a bug in the relevant Java libraries when parsing ticket cache. See "this thread on the Kerberos development mailing list":http://comments.gmane.org/gmane.comp.encryption.kerberos.devel/9261 for more information.
+p. _Note that I am using keytabs for clients in the above. You may also use: @useTicketCache=true@ and @useKeyTab=false@. If so, you must do @kinit@ with the appropriate arguments to initialize your ticket cache. You must also run @kinit -R@ from your command line after this. This seems to be due to a bug in the relevant Java libraries when parsing ticket cache. See "this thread on the Kerberos development mailing list":http://comments.gmane.org/gmane.comp.encryption.kerberos.devel/9261 for more information.
 
 h2. Start Zookeeper Server 
 
