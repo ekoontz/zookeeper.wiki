@@ -18,34 +18,19 @@ bc.. ant-junit
 
 p. .. so that you can run @ant test@. In fact, you will not be able to run the complete @ant test@ unless you install a lot of other C++-related packages; see [[Running Zookeeper's 'ant test' on AWS EC2 Linux]].
 
-h2. Clone my Zookeeper Repository..
+h2. Clone Zookeeper
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/ekoontz/zookeeper.git
+Starting with "release 3.4":http://zookeeper.apache.org/doc/r3.4.2/releasenotes.html#prevchanges, Zookeeper has "built-in":https://issues.apache.org/jira/browse/ZOOKEEPER-938 the security features described here.
 
-h2. ..unless you are a developer with a Github account,
-
-p. in which case, set up SSH to connect to your GitHub account.
-
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cat ~/.ssh/config
-Host *.github.com
-     Hostname github.com
-     User git
-     Host github.com
-     IdentityFile ~/.ssh/ec2
-[ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git@github.com:ekoontz/zookeeper.git
-
-p. _Substitute your username for @ekoontz@ in the above._
-
-h2. Switch to the @sasl@ branch
-
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ cd zookeeper
-[ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ git checkout sasl
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 ~]$ git clone git://github.com/apache/zookeeper.git
 
 h2. Build 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JAVA_HOME=/usr/lib/jvm/java-openjdk
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export PATH=$JAVA_HOME/bin:$PATH
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ ant clean compile
+
+Note: in production, you may decide to use a different JDK rather than OpenJDK, but OpenJDK will work fine for evaluation.
 
 h2. Setup Kerberos KDC 
 
