@@ -7,7 +7,7 @@ p. _Note that from some of the above package names, that we're using the 64-bit 
 
 h2. Get cppunit from sourceforge
 
-p. Currently 1.12.1 is the latest cppunit version available. @wget@ this file from "Sourceforge":http://sourceforge.net/settings/mirror_choices?projectname=cppunit&filename=cppunit/1.12.1/cppunit-1.12.1.tar.gz.
+p. Currently 1.12.1 is the latest cppunit version available. Get the tarball for cppunit version 1.12.1 from "Sourceforge":http://sourceforge.net/projects/cppunit/files/cppunit/.
 
 h3. Build cppunit with the appropriate flags
 
