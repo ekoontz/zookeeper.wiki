@@ -30,8 +30,6 @@ bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export JAVA_HOME=/usr/lib/jvm/
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ export PATH=$JAVA_HOME/bin:$PATH
 [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ ant clean compile
 
-Note: in production, you may decide to use a different JDK rather than OpenJDK, but OpenJDK will work fine for evaluation.
-
 h2. Setup Kerberos KDC 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ sudo kdb5_util create -s
