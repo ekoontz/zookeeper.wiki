@@ -188,7 +188,8 @@ snapshot.0
 2011-02-09 21:19:17,351 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
 
 h2. (in shell #2) Start Zookeeper Client 
-p. Unlike the server's command-line starter script @bin/zkServer.sh@, the client's command-line starter script lacks a @printcmd@ option. 
+
+p. (Unlike the server's command-line starter script @bin/zkServer.sh@, the client's command-line starter script lacks a @printcmd@ option).
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181
 
@@ -216,11 +217,18 @@ bc.. [zk: (CONNECTED) 6] getAcl /test
 'sasl,'myzkclient@EXAMPLE.COM
 : cdrwa
 
-h2. (in shell #2) Test authorization with authorized client.
+h2. Test authorization with authorized client.
 
-(TODO: paste session)
+Please see the following JUnit tests, which verify that SASL-authenticated clients are granted the correct access by the Zookeeper server to the nodes to which they've been authorized:
 
-h2. (in shell #2) Test authorization failure with unauthorized client.
+* "SaslAuthTest":https://github.com/apache/zookeeper/blob/trunk/src/java/test/org/apache/zookeeper/test/SaslAuthTest.java
+* "SaslAuthDesignatedClientTest":https://github.com/apache/zookeeper/blob/trunk/src/java/test/org/apache/zookeeper/test/SaslAuthDesignatedClientTest.java
 
-(TODO: paste session)
+h2. Test authorization failure with unauthorized client.
+
+Please see the following JUnit tests, which verify that clients which are denied access to resources to which they have not been been authorized:
+
+* "SaslAuthFailTest":https://github.com/apache/zookeeper/blob/trunk/src/java/test/org/apache/zookeeper/test/SaslAuthFailTest.java
+* "SaslAuthFailDesignatedClientTests":https://github.com/apache/zookeeper/blob/trunk/src/java/test/org/apache/zookeeper/test/SaslAuthFailDesignatedClientTest.java
+* "SaslAuthMissingClientConfigTests":https://github.com/apache/zookeeper/blob/trunk/src/java/test/org/apache/zookeeper/test/SaslAuthMissingClientConfigTest.java
 
