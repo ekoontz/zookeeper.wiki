@@ -157,7 +157,7 @@ p. _Note that I am using keytabs for clients in the above. You may also use: @us
 
 h2. Start Zookeeper Server 
 
-p. Test execution command-line with @print-cmd@:
+p. Test execution command-line with @print-cmd@ (note the presence of @-Djava.security.auth.login.config=@ : in your environment, make sure that its value points to the correct JAAS configuration file):
 
 bc.. [[ec2-user@domU-12-31-39-14-39-61 zookeeper]$ bin/zkServer.sh print-cmd
 JMX enabled by default
@@ -188,8 +188,13 @@ snapshot.0
 2011-02-09 21:19:17,351 [myid:] - INFO  [main:FileTxnSnapLog@208] - Snapshotting: 0
 
 h2. (in shell #2) Start Zookeeper Client 
+p. Unlike the server's command-line starter script @bin/zkServer.sh@, the client's command-line starter script lacks a @printcmd@ option. 
 
 bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181
+
+You should see a line similar to the following in the client output:
+
+bc. 2012-02-12 09:10:56,458 [myid:] - INFO  [main-SendThread(localhost.localdomain:2181):ZooKeeperSaslClient@98] - Found Login Context section 'Client': will use it to attempt to SASL-authenticate.
 
 h2. (in shell #1) Watch client activity in Zookeeper Server log: 
 
