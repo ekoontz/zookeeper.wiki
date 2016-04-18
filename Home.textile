@@ -191,7 +191,7 @@ h2. (in shell #2) Start Zookeeper Client
 
 p. (Unlike the server's command-line starter script @bin/zkServer.sh@, the client's command-line starter script lacks a @printcmd@ option).
 
-bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server 127.0.0.1:2181
+bc.. [ec2-user@domU-12-31-39-0E-7D-D1 zookeeper]$ bin/zkCli.sh -server localhost:2181
 
 You should see a line similar to the following in the client output:
 
